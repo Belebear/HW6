@@ -47,13 +47,14 @@ public class PetrovichTest extends TestBase {
 
     static Stream<Arguments> selectCityCheckInHeader() {
         return Stream.of(Arguments.of(
-                Cities.KALUGA,"Калуга"),
+                        Cities.KALUGA, "Калуга"),
                 Arguments.of(
-                        Cities.SAINT_PETERSBURG,"Санкт-Петербург"),
+                        Cities.SAINT_PETERSBURG, "Санкт-Петербург"),
                 Arguments.of(
                         Cities.VLADIMIR, "Владимир")
         );
     }
+
     @MethodSource
     @ParameterizedTest(name = "Соответствие выбранного города \"{0}\" с городом в хедере")
     @Tag("Critical")
